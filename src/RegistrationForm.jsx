@@ -574,7 +574,18 @@ export default function RegistrationForm() {
                     </RadioGroup>
                   )}
                 />
-                {errors.goTagIt && <Typography color="error" variant="caption">{errors.goTagIt.message}</Typography>}
+                {errors.goTagIt && <Typography color="error" variant="caption" sx={{ display: 'block', mb: 1 }}>{errors.goTagIt.message}</Typography>}
+                <Box sx={{ mt: 1, p: 1.5, bgcolor: '#f8f9fa', borderRadius: 1, borderLeft: '4px solid #1976d2' }}>
+                  <Typography variant="body2" sx={{ color: '#555', mb: 0.5 }}>
+                    <strong>Note:</strong>
+                  </Typography>
+                  <Typography variant="body2" sx={{ color: '#555', mb: 0.5 }}>
+                    <strong>Case I:</strong> If a user clicks on <em>Yes</em>, then the location popup will appear as 'Allow while visiting the site', 'Allow this time', and 'Never allow'.
+                  </Typography>
+                  <Typography variant="body2" sx={{ color: '#555' }}>
+                    <strong>Case II:</strong> If a user clicks on <em>No</em>, then the popup will not appear and everything will go in the flow.
+                  </Typography>
+                </Box>
               </Box>
 
               {/* 8 & 9. Contact Information */}
