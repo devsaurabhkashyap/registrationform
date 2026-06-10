@@ -324,7 +324,7 @@ export default function RegistrationForm() {
                                 placeholder="Temp (e.g., 25)"
                                 variant="outlined"
                                 size="small"
-                                sx={{ mb: 0, minWidth: '180px' }}
+                                sx={{ mb: 0, width: { xs: '100%', sm: '180px' } }}
                                 error={!!getComponentError(index, 'temperature')}
                                 helperText={getComponentError(index, 'temperature')?.message}
                               />
@@ -352,7 +352,7 @@ export default function RegistrationForm() {
                                 placeholder="Humidity (e.g., 60)"
                                 variant="outlined"
                                 size="small"
-                                sx={{ mb: 0, minWidth: '180px' }}
+                                sx={{ mb: 0, width: { xs: '100%', sm: '180px' } }}
                                 error={!!getComponentError(index, 'humidity')}
                                 helperText={getComponentError(index, 'humidity')?.message}
                               />
@@ -384,7 +384,7 @@ export default function RegistrationForm() {
                                   type="number"
                                   placeholder="e.g., 20"
                                   variant="outlined"
-                                  sx={{ mb: 0, minWidth: '280px' }}
+                                  sx={{ mb: 0, width: { xs: '100%', sm: '280px' } }}
                                   error={!!getComponentError(index, 'reeferLoadCapacity')}
                                   helperText={getComponentError(index, 'reeferLoadCapacity')?.message}
                                 />
@@ -412,7 +412,7 @@ export default function RegistrationForm() {
                                   type="number"
                                   placeholder="e.g., 5"
                                   variant="outlined"
-                                  sx={{ mb: 0, minWidth: '280px' }}
+                                  sx={{ mb: 0, width: { xs: '100%', sm: '280px' } }}
                                   error={!!getComponentError(index, 'reeferNumVehicles')}
                                   helperText={getComponentError(index, 'reeferNumVehicles')?.message}
                                 />
@@ -437,7 +437,7 @@ export default function RegistrationForm() {
                                 type="number"
                                 placeholder="e.g., 500"
                                 variant="outlined"
-                                sx={{ mb: 0, minWidth: '280px' }}
+                                sx={{ mb: 0, width: { xs: '100%', sm: '280px' } }}
                                 error={!!getComponentError(index, 'capacity')}
                                 helperText={getComponentError(index, 'capacity')?.message}
                               />
