@@ -583,7 +583,7 @@ export default function RegistrationForm() {
                     <strong>Case I:</strong> If a user clicks on <em>Yes</em>, then the location popup will appear as 'Allow while visiting the site', 'Allow this time', and 'Never allow'.
                   </Typography>
                   <Typography variant="body2" sx={{ color: '#555' }}>
-                    <strong>Case II:</strong> If a user clicks on <em>No</em>, then the popup will not appear and everything will go in the flow.
+                    <strong>Case II:</strong> If a user clicks on <em>No</em>, then the popup will not appear.
                   </Typography>
                 </Box>
               </Box>
